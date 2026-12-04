@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Facture" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF5F7FB</item>
+    </style>
+</resources>
